@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#f6f8fc;color:#17243b;font-family:Arial,Helvetica,sans-serif}
+button,input,select,textarea{font:inherit}
+.panel{background:white;border:1px solid #e8ebf3;border-radius:18px;box-shadow:0 8px 30px rgba(27,39,74,.045)}
+.btn{background:#5b63d3;color:white;border-radius:11px;padding:11px 16px;font-weight:700}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.field{width:100%;border:1px solid #dfe3ed;border-radius:10px;padding:11px;background:white;color:#17243b}
+.muted{color:#73809a}
